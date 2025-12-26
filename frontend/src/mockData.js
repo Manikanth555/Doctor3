@@ -81,7 +81,7 @@ export const doctorData = {
   ],
   
   clinic: {
-    name: "Anderson Family Healthcare Center",
+    name: "Sagar Family Healthcare Center",
     address: "456 Medical Plaza, Suite 201, Downtown District, City, State 12345",
     timings: [
       { days: "Monday - Friday", hours: "9:00 AM - 6:00 PM" },
