@@ -1,11 +1,11 @@
 // Professional mock data for doctor portfolio
 
 export const doctorData = {
-  name: "Dr. Sarah Anderson",
+  name: "Dr. Vinayak Sagar",
   specialization: "General Physician",
   experience: 15,
   phone: "+1 (555) 123-4567",
-  email: "dr.anderson@healthcare.com",
+  email: "dr.vinayaksagar@healthcare.com",
   introduction: "Dedicated to providing compassionate, patient-centered care with over 15 years of experience. I believe in treating each patient as an individual, focusing on prevention, wellness, and comprehensive healthcare solutions.",
   
   expertise: [
