@@ -86,7 +86,7 @@ export const doctorData = {
 
   clinic: {
     name: "Sagar Family Healthcare Center",
-    address: "Plot No. 45, Banjara Hills, Hyderabad, Telangana 500034, India",
+    address: "Plot No. 123, Sri Sai Plaza, Dilsuknagar, Hyderabad, Telangana 500060, India",
     timings: [
       { days: "Monday - Friday", hours: "9:00 AM - 6:00 PM" },
       { days: "Saturday", hours: "10:00 AM - 2:00 PM" },
