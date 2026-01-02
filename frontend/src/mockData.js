@@ -21,17 +21,17 @@ export const doctorData = {
   education: [
     {
       degree: "Doctor of Medicine (MD)",
-      institution: "Johns Hopkins University School of Medicine",
+      institution: "Osmania Medical College, Hyderabad",
       year: "2009",
     },
     {
       degree: "Bachelor of Science in Biology",
-      institution: "University of California, Berkeley",
+      institution: "University of Hyderabad",
       year: "2005",
     },
     {
       degree: "Board Certified - Internal Medicine",
-      institution: "American Board of Internal Medicine",
+      institution: "Medical Council of India",
       year: "2012",
     },
   ],
@@ -39,17 +39,17 @@ export const doctorData = {
   experience_history: [
     {
       role: "Senior Physician",
-      organization: "City General local hyderabad,telangana,india,",
+      organization: "Apollo Hospitals, Hyderabad",
       duration: "2015 - Present (9 years)",
     },
     {
       role: "General Practitioner",
-      organization: "Community Health Clinic",
+      organization: "Fortis Hospital, Kondapur, Hyderabad",
       duration: "2012 - 2015 (3 years)",
     },
     {
       role: "Resident Physician",
-      organization: "Metropolitan Medical Center",
+      organization: "Medicana Hospital, Madhapur, Hyderabad",
       duration: "2009 - 2012 (3 years)",
     },
   ],
@@ -86,8 +86,7 @@ export const doctorData = {
 
   clinic: {
     name: "Sagar Family Healthcare Center",
-    address:
-      "456 Medical Plaza, Suite 201, Downtown District, City, State 12345",
+    address: "Plot No. 45, Banjara Hills, Hyderabad, Telangana 500034, India",
     timings: [
       { days: "Monday - Friday", hours: "9:00 AM - 6:00 PM" },
       { days: "Saturday", hours: "10:00 AM - 2:00 PM" },
