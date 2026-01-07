@@ -2,91 +2,94 @@
 
 export const doctorData = {
   name: "Dr. Vinayak Sagar",
-  specialization: "General Physician",
+  specialization: "Neuropsychiatrist",
   experience: 15,
   phone: "+1 (555) 123-4567",
   email: "dr.vinayaksagar@healthcare.com",
   introduction:
-    "Dedicated to providing compassionate, patient-centered care with over 15 years of experience. I believe in treating each patient as an individual, focusing on prevention, wellness, and comprehensive healthcare solutions.",
+    "Dedicated to providing compassionate, patient-centered care with over 15 years of experience in Neuropsychiatry. I specialize in the diagnosis and treatment of disorders affecting the brain and behavior, focusing on holistic mental and neurological wellness.",
 
   expertise: [
-    "Comprehensive Health Diagnosis",
-    "Preventive Care & Wellness Programs",
-    "Chronic Disease Management",
-    "Emergency Medical Consultation",
-    "Geriatric Care",
-    "Family Medicine",
+    "Neuropsychiatric Evaluation",
+    "Cognitive Behavioral Therapy",
+    "Dementia & Memory Disorders",
+    "Mood & Anxiety Disorders",
+    "Sleep Medicine",
+    "Brain Injury Rehabilitation",
   ],
 
   education: [
     {
-      degree: "Doctor of Medicine (MD)",
+      degree: "Doctor of Medicine (MD) in Psychiatry",
       institution: "Osmania Medical College, Hyderabad",
       year: "2009",
     },
     {
-      degree: "Bachelor of Science in Biology",
-      institution: "University of Hyderabad",
+      degree: "MBBS",
+      institution: "Osmania Medical College, Hyderabad",
       year: "2005",
     },
     {
-      degree: "Board Certified - Internal Medicine",
-      institution: "Medical Council of India",
+      degree: "Fellowship in Neuropsychiatry",
+      institution: "NIMHANS, Bangalore",
       year: "2012",
     },
   ],
 
   experience_history: [
     {
-      role: "Senior Physician",
+      role: "Senior Neuropsychiatrist",
       organization: "Apollo Hospitals, Hyderabad",
       duration: "2015 - Present (9 years)",
     },
     {
-      role: "General Practitioner",
+      role: "Consultant Psychiatrist",
       organization: "Fortis Hospital, Kondapur, Hyderabad",
       duration: "2012 - 2015 (3 years)",
     },
     {
-      role: "Resident Physician",
-      organization: "Medicana Hospital, Madhapur, Hyderabad",
+      role: "Resident in Psychiatry",
+      organization: "Institute of Mental Health, Hyderabad",
       duration: "2009 - 2012 (3 years)",
     },
   ],
 
   services: [
     {
-      title: "In-Person Consultation",
+      title: "Neuropsychiatric Assessment",
       description:
-        "Comprehensive medical examination and diagnosis at our clinic",
+        "Comprehensive evaluation of cognitive, behavioral, and emotional functioning",
     },
     {
-      title: "Online Consultation",
-      description: "Virtual healthcare from the comfort of your home",
+      title: "Psychotherapy Sessions",
+      description: "Evidence-based counseling and therapeutic interventions",
     },
     {
-      title: "Health Checkups",
+      title: "Memory Clinic",
       description:
-        "Regular preventive health screenings and wellness assessments",
+        "Specialized care for Alzheimer's, dementia, and memory-related concerns",
     },
     {
-      title: "Follow-up Care",
-      description: "Continuous monitoring and treatment adjustments",
-    },
-    {
-      title: "Chronic Disease Management",
+      title: "Sleep Disorder Treatment",
       description:
-        "Specialized care for diabetes, hypertension, and other conditions",
+        "Diagnosis and management of insomnia, apnea, and other sleep issues",
     },
     {
-      title: "Emergency Consultation",
-      description: "Urgent care services for immediate medical needs",
+      title: "Mood Disorder Management",
+      description:
+        "Specialized care for depression, bipolar disorder, and anxiety",
+    },
+    {
+      title: "Headache & Migraine Clinic",
+      description:
+        "Advanced treatment protocols for chronic headaches and migraines",
     },
   ],
 
   clinic: {
     name: "Sagar Family Healthcare Center",
-    address: "Plot No. 123, Sri Sai Plaza, Dilsuknagar, Hyderabad, Telangana 500060, India",
+    address:
+      "Plot No. 123, Sri Sai Plaza, Dilsuknagar, Hyderabad, Telangana 500060, India",
     timings: [
       { days: "Monday - Friday", hours: "9:00 AM - 6:00 PM" },
       { days: "Saturday", hours: "10:00 AM - 2:00 PM" },
@@ -96,19 +99,19 @@ export const doctorData = {
 
   testimonials: [
     {
-      name: "Robert Mitchell",
+      name: "Rajesh Malhotra",
       age: 68,
-      text: "Dr. Anderson has been my physician for 8 years. She is thorough, patient, and always takes time to explain everything clearly. I trust her completely with my health.",
+      text: "Dr. Sagar has been my physician for 8 years. He is thorough, patient, and always takes time to explain everything clearly. I trust him completely with my health.",
     },
     {
-      name: "Maria Gonzalez",
+      name: "Sunita Sharma",
       age: 55,
-      text: "Excellent doctor! She helped me manage my diabetes and blood pressure. Her caring approach made all the difference. Highly recommend!",
+      text: "Excellent doctor! He helped me manage my diabetes and blood pressure. His caring approach made all the difference. Highly recommend!",
     },
     {
-      name: "James Peterson",
+      name: "Amit Patel",
       age: 72,
-      text: "Professional, knowledgeable, and compassionate. Dr. Anderson listens to concerns and provides practical solutions. Best doctor I've had in years.",
+      text: "Professional, knowledgeable, and compassionate. Dr. Sagar listens to concerns and provides practical solutions. Best doctor I've had in years.",
     },
   ],
 };

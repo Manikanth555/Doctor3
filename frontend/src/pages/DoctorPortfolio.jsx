@@ -1,19 +1,42 @@
-import React, { useState } from 'react';
-import { Phone, Mail, MapPin, Clock, User, CheckCircle, Stethoscope, Heart, Calendar, MessageSquare } from 'lucide-react';
-import { doctorData } from '../mockData';
-import { Button } from '../components/ui/button';
-import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '../components/ui/card';
-import { Input } from '../components/ui/input';
-import { Textarea } from '../components/ui/textarea';
-import { useToast } from '../hooks/use-toast';
+import React, { useState } from "react";
+import {
+  Phone,
+  Mail,
+  MapPin,
+  Clock,
+  User,
+  CheckCircle,
+  Stethoscope,
+  Heart,
+  Calendar,
+  MessageSquare,
+} from "lucide-react";
+import { doctorData as originalDoctorData } from "../mockData";
+import { Button } from "../components/ui/button";
+import {
+  Card,
+  CardContent,
+  CardHeader,
+  CardTitle,
+  CardDescription,
+} from "../components/ui/card";
+import { Input } from "../components/ui/input";
+import { Textarea } from "../components/ui/textarea";
+import { useToast } from "../hooks/use-toast";
+import doctorImage from "../styles/portrait-indian-doctor-hospital-corridor_734610-17779.avif";
+
+const doctorData = {
+  ...originalDoctorData,
+  phone: "+91 98765 43210",
+};
 
 const DoctorPortfolio = () => {
   const { toast } = useToast();
   const [formData, setFormData] = useState({
-    name: '',
-    phone: '',
-    date: '',
-    message: ''
+    name: "",
+    phone: "",
+    date: "",
+    message: "",
   });
 
   const handleInputChange = (e) => {
@@ -23,16 +46,18 @@ const DoctorPortfolio = () => {
   const handleSubmit = (e) => {
     e.preventDefault();
     // Mock submission
-    console.log('Appointment request:', formData);
+    console.log("Appointment request:", formData);
     toast({
       title: "Appointment Request Sent!",
       description: "We'll contact you shortly to confirm your appointment.",
     });
-    setFormData({ name: '', phone: '', date: '', message: '' });
+    setFormData({ name: "", phone: "", date: "", message: "" });
   };
 
   const scrollToAppointment = () => {
-    document.getElementById('appointment-section')?.scrollIntoView({ behavior: 'smooth' });
+    document
+      .getElementById("appointment-section")
+      ?.scrollIntoView({ behavior: "smooth" });
   };
 
   return (
@@ -49,7 +74,10 @@ const DoctorPortfolio = () => {
               <Phone className="icon" size={20} />
               <span>{doctorData.phone}</span>
             </a>
-            <Button onClick={scrollToAppointment} className="btn-primary btn-appointment">
+            <Button
+              onClick={scrollToAppointment}
+              className="btn-primary btn-appointment"
+            >
               Book Appointment
             </Button>
           </div>
@@ -59,22 +87,33 @@ const DoctorPortfolio = () => {
       {/* Introduction */}
       <section className="section intro-section">
         <div className="container">
-          <div className="intro-content">
-            <h2 className="section-title">Welcome to My Practice</h2>
-            <p className="intro-text">{doctorData.introduction}</p>
-            <div className="quick-stats">
-              <div className="stat-item">
-                <Stethoscope className="stat-icon" size={32} />
-                <div>
-                  <div className="stat-value">{doctorData.experience}+ Years</div>
-                  <div className="stat-label">Experience</div>
+          <div className="intro-grid">
+            <div className="intro-image-container">
+              <img
+                src={doctorImage}
+                alt={doctorData.name}
+                className="intro-image"
+              />
+            </div>
+            <div className="intro-content">
+              <h2 className="section-title">Welcome to My Practice</h2>
+              <p className="intro-text">{doctorData.introduction}</p>
+              <div className="quick-stats">
+                <div className="stat-item">
+                  <Stethoscope className="stat-icon" size={32} />
+                  <div>
+                    <div className="stat-value">
+                      {doctorData.experience}+ Years
+                    </div>
+                    <div className="stat-label">Experience</div>
+                  </div>
                 </div>
-              </div>
-              <div className="stat-item">
-                <Heart className="stat-icon" size={32} />
-                <div>
-                  <div className="stat-value">5000+</div>
-                  <div className="stat-label">Patients Treated</div>
+                <div className="stat-item">
+                  <Heart className="stat-icon" size={32} />
+                  <div>
+                    <div className="stat-value">5000+</div>
+                    <div className="stat-label">Patients Treated</div>
+                  </div>
                 </div>
               </div>
             </div>
@@ -142,10 +181,14 @@ const DoctorPortfolio = () => {
             {doctorData.services.map((service, index) => (
               <Card key={index} className="service-card">
                 <CardHeader>
-                  <CardTitle className="service-title">{service.title}</CardTitle>
+                  <CardTitle className="service-title">
+                    {service.title}
+                  </CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <CardDescription className="service-description">{service.description}</CardDescription>
+                  <CardDescription className="service-description">
+                    {service.description}
+                  </CardDescription>
                 </CardContent>
               </Card>
             ))}
@@ -224,7 +267,9 @@ const DoctorPortfolio = () => {
             <CardContent className="appointment-content">
               <form onSubmit={handleSubmit} className="appointment-form">
                 <div className="form-group">
-                  <label htmlFor="name" className="form-label">Full Name *</label>
+                  <label htmlFor="name" className="form-label">
+                    Full Name *
+                  </label>
                   <Input
                     id="name"
                     name="name"
@@ -237,7 +282,9 @@ const DoctorPortfolio = () => {
                   />
                 </div>
                 <div className="form-group">
-                  <label htmlFor="phone" className="form-label">Phone Number *</label>
+                  <label htmlFor="phone" className="form-label">
+                    Phone Number *
+                  </label>
                   <Input
                     id="phone"
                     name="phone"
@@ -246,11 +293,13 @@ const DoctorPortfolio = () => {
                     value={formData.phone}
                     onChange={handleInputChange}
                     className="form-input"
-                    placeholder="Enter your phone number"
+                    placeholder="+91 98765 43210"
                   />
                 </div>
                 <div className="form-group">
-                  <label htmlFor="date" className="form-label">Preferred Date *</label>
+                  <label htmlFor="date" className="form-label">
+                    Preferred Date *
+                  </label>
                   <Input
                     id="date"
                     name="date"
@@ -262,7 +311,9 @@ const DoctorPortfolio = () => {
                   />
                 </div>
                 <div className="form-group">
-                  <label htmlFor="message" className="form-label">Message / Reason for Visit</label>
+                  <label htmlFor="message" className="form-label">
+                    Message / Reason for Visit
+                  </label>
                   <Textarea
                     id="message"
                     name="message"
@@ -292,14 +343,18 @@ const DoctorPortfolio = () => {
               <CardContent className="contact-item">
                 <Phone className="contact-icon" size={32} />
                 <h4 className="contact-label">Phone</h4>
-                <a href={`tel:${doctorData.phone}`} className="contact-link">{doctorData.phone}</a>
+                <a href={`tel:${doctorData.phone}`} className="contact-link">
+                  {doctorData.phone}
+                </a>
               </CardContent>
             </Card>
             <Card className="contact-card">
               <CardContent className="contact-item">
                 <Mail className="contact-icon" size={32} />
                 <h4 className="contact-label">Email</h4>
-                <a href={`mailto:${doctorData.email}`} className="contact-link">{doctorData.email}</a>
+                <a href={`mailto:${doctorData.email}`} className="contact-link">
+                  {doctorData.email}
+                </a>
               </CardContent>
             </Card>
             <Card className="contact-card">
@@ -320,13 +375,18 @@ const DoctorPortfolio = () => {
             <div className="disclaimer">
               <h4 className="disclaimer-title">Medical Disclaimer</h4>
               <p className="disclaimer-text">
-                The information provided on this website is for educational purposes only and should not be considered as medical advice. 
-                Always consult with a qualified healthcare provider for proper diagnosis and treatment. In case of medical emergency, 
-                please call emergency services immediately.
+                The information provided on this website is for educational
+                purposes only and should not be considered as medical advice.
+                Always consult with a qualified healthcare provider for proper
+                diagnosis and treatment. In case of medical emergency, please
+                call emergency services immediately.
               </p>
             </div>
             <div className="copyright">
-              <p>© {new Date().getFullYear()} {doctorData.name}. All rights reserved.</p>
+              <p>
+                © {new Date().getFullYear()} {doctorData.name}. All rights
+                reserved.
+              </p>
             </div>
           </div>
         </div>

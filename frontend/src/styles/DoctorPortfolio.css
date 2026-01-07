@@ -156,10 +156,27 @@
   background: linear-gradient(to bottom, var(--accent-wash), transparent);
 }
 
+.intro-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.intro-image {
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  object-fit: cover;
+}
+
 .intro-content {
-  max-width: 800px;
-  margin: 0 auto;
-  text-align: center;
+  text-align: left;
+}
+
+.intro-content .section-title {
+  text-align: left;
 }
 
 .intro-text {
@@ -171,7 +188,7 @@
 
 .quick-stats {
   display: flex;
-  justify-content: center;
+  justify-content: flex-start;
   gap: 3rem;
   flex-wrap: wrap;
 }
@@ -619,6 +636,20 @@
   .header-actions {
     width: 100%;
     justify-content: space-between;
+  }
+
+  .intro-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .intro-content, 
+  .intro-content .section-title {
+    text-align: center;
+  }
+
+  .quick-stats {
+    justify-content: center;
   }
 
   .btn-appointment {
